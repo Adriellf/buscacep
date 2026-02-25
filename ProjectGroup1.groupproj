@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{C5784B5F-1A77-49F2-9A7D-BFBE638FEB5E}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="ProjectBuscaCep.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="ProjectTeste.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="ProjectBuscaCep">
+        <MSBuild Projects="ProjectBuscaCep.dproj"/>
+    </Target>
+    <Target Name="ProjectBuscaCep:Clean">
+        <MSBuild Projects="ProjectBuscaCep.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ProjectBuscaCep:Make">
+        <MSBuild Projects="ProjectBuscaCep.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="ProjectTeste">
+        <MSBuild Projects="ProjectTeste.dproj"/>
+    </Target>
+    <Target Name="ProjectTeste:Clean">
+        <MSBuild Projects="ProjectTeste.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ProjectTeste:Make">
+        <MSBuild Projects="ProjectTeste.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="ProjectBuscaCep;ProjectTeste"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="ProjectBuscaCep:Clean;ProjectTeste:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="ProjectBuscaCep:Make;ProjectTeste:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

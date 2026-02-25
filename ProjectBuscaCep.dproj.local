@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/02/25 17:01:57.813,=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:02:13.316,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Uprincipal.dfm=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/02/25 17:02:13.316,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Uprincipal.pas=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:02:21.822,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\ProjectTest.dproj=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/02/25 17:04:59.344,=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:05:09.728,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\uCepModel.pas=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:05:47.336,=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:06:16.573,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\uCepService.pas=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:06:52.135,=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:07:13.373,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\uMainViewIntf.pas=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:07:35.158,=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 17:07:59.021,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\uMainController.pas=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 18:10:49.341,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\ProjectBuscaCep.dproj=C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\ProjectTest.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

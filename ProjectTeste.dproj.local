@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/02/25 18:11:09.574,=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 18:11:18.226,C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\ProjectTeste.dproj=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/02/25 18:11:34.674,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\UTest.pas=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/25 18:11:38.181,C:\Users\Adrie\OneDrive\Área de Trabalho\teste_totvs\ProjectTeste.dproj=C:\Users\Adrie\OneDrive\Documents\Embarcadero\Studio\Projects\ProjectTeste.dproj</Transaction>
+  </Transactions>
+  <ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="TestCepService.pas"/>
+    <File Path="TestMainController.pas"/>
+    <File Path="uCepModel.pas"/>
+    <File Path="uCepService.pas"/>
+    <File Path="uMainController.pas"/>
+    <File Path="uMainViewIntf.pas"/>
+    <File Path="uMockCepProvider.pas"/>
+    <File Path="uMockMainView.pas"/>
+  </ProjectSortOrder>
+</BorlandProject>
